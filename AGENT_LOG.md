@@ -6,6 +6,12 @@ or tokens.
 
 ---
 
+## 2026-11-27 - Link the Emerging Technology Hub
+
+**Changed.** `index.html`. Written on: mac · claude-code. Requested by Micah.
+
+Added <https://minerclass.github.io/emerging-tech-hub/> to the footer hub links. No other content changed.
+
 ## 2026-09-10 - Register After the Ban
 
 Added the live After the Ban companion as a Writing card next to The Pouch and
